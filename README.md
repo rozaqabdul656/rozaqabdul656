@@ -1,6 +1,6 @@
 ## Hi, I'm Rozaq 👋  
 🚀 Tech Lead | Senior Backend Engineer | Web3 & Fintech Enthusiast  
-🧠 Clean Architecture | Payment Gateway Builder | OSS Contributor  
+🧠 Clean Architecture | OSS Contributor  
 
 ---
 
