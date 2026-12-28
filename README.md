@@ -1,5 +1,6 @@
 ## Hi, I'm Rozaq 👋  
-🚀 Tech Lead | Senior Backend Engineer | Web3 & Fintech Enthusiast  
+🚀 Tech Lead | Senior Backend Engineer | Web3 & Fintech  
+🧠 AI Engineering | Small Language Model Research  
 🧠 Clean Architecture | OSS Contributor  
 
 ---
@@ -14,6 +15,7 @@
 - 📈 Focused on system scalability, clean architecture, observability, and performance
 - 🏦 Specialized in scalable payment gateway infrastructure (Crypto & Fiat)  
 - 🧠 Passionate about blockchain infra, distributed systems, and AI agents  
+- 🔬 Building **[Microcoder](https://github.com/rozaqabdul656/microcoder)**, a compact language model trained from scratch with a focus on coding and reasoning
 - 🧪 Builder of **[CoFi Xyntra](https://github.com/CoFi-Xyntra)** – an AI-powered DeFi Copilot  
 
 ---
@@ -22,6 +24,9 @@
 
 **Languages**  
 TypeScript, Go, Rust, PHP, Python, Node.js, Java, C++, SQL
+
+**AI Engineering & Model Research**  
+Python, Apple MLX, Transformer architecture, BPE tokenization, model training, curriculum learning, dataset curation, benchmark design and evaluation
 
 **Backend Frameworks**  
 NestJS, Fastify, Laravel, FastAPI, Gin, Echo, Spring Boot
@@ -47,7 +52,7 @@ Microservices, RESTful APIs, Clean Architecture, GRPC, Domain-Driven Design
 
 #### 🧠 [Microcoder](https://github.com/rozaqabdul656/microcoder)
 > Open-source research on compact coding models built from scratch with Python and Apple MLX.<br>
-> A 40M-parameter Transformer, Go-focused training experiments, and a deterministic verifier for bounded algorithmic tasks. The latest hybrid prototype solves 10 of 17 test tasks, abstaining on the rest; all 10 accepted solutions passed 960 checks. **Experimental** · Apache 2.0
+> A 40M-parameter Transformer with a logic-first curriculum, verified training data, and independent benchmarks. Current research evaluates arithmetic, pseudocode, and reasoning before advancing to Go coding. A separate hybrid prototype combines learned proposals with deterministic verification. **Experimental** · Apache 2.0 · [Research progress](https://github.com/rozaqabdul656/microcoder/blob/main/docs/PROGRESS.md)
 
 #### 🧠 [CoFi Xyntra](https://github.com/CoFi-Xyntra)
 > Your intelligent DeFi copilot — powered by AI and on-chain execution.  
