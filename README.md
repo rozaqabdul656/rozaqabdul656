@@ -43,7 +43,11 @@ Microservices, RESTful APIs, Clean Architecture, GRPC, Domain-Driven Design
 
 ---
 
-### ⚒️ Highlight Project
+### ⚒️ Highlight Projects
+
+#### 🧠 [Microcoder](https://github.com/rozaqabdul656/microcoder)
+> Open-source research on compact coding models built from scratch with Python and Apple MLX.<br>
+> A 40M-parameter Transformer, Go-focused training experiments, and a deterministic verifier for bounded algorithmic tasks. The latest hybrid prototype solves 10 of 17 test tasks, abstaining on the rest; all 10 accepted solutions passed 960 checks. **Experimental** · Apache 2.0
 
 #### 🧠 [CoFi Xyntra](https://github.com/CoFi-Xyntra)
 > Your intelligent DeFi copilot — powered by AI and on-chain execution.  
